@@ -56,7 +56,7 @@ public sealed record AppOptions(
 
 		string? judgePath = null;
 		var repos = new List<RepositorySlug>();
-		var output = new DirectoryInfo(Directory.GetCurrentDirectory());
+		var output = new DirectoryInfo(Path.Combine(Directory.GetCurrentDirectory(), "reports"));
 		var format = ReportFormat.All;
 		var backend = JudgeBackend.Copilot;
 		var envFile = default(FileInfo);
